@@ -1,6 +1,6 @@
 # The Cheapest Places to Buy a House in the UK (2025 Edition)
 
-Owning a home in the UK can often feel like chasing a dream — especially when you look at skyrocketing prices in cities like London, Manchester, and Bristol. But here’s the good news: 2025 has opened the door for more affordable housing opportunities than we’ve seen in years. Thanks to smarter finance solutions from [FridaFinance](https://fridafinance.com/)
+Owning a home in the UK can often feel like chasing a dream — especially when you look at skyrocketing prices in cities like London, Manchester, and Bristol. But here’s the good news: 2025 has opened the door for more affordable housing opportunities than we’ve seen in years. Thanks to smarter finance solutions from [Frida Finance](https://fridafinance.com/)
 , buyers can now step onto the property ladder with confidence — and without emptying their savings accounts.
 
 With regional regeneration, flexible remote work lifestyles, and government investment in the North and Scotland, it’s now possible to find a comfortable home for under £150,000. Whether you’re a first-time buyer or a seasoned investor, the housing market is shifting — and knowing the cheapest places to buy a house in the UK could help you make the smartest move of 2025.
@@ -65,7 +65,7 @@ Cultural and rural charm
 
 Average Price (2025): £130,000
 
-Sunderland has transformed from an industrial port into a modern digital hub. With sea views, strong employment growth, and affordable property, it’s one of theThe **Cheapest Places to Buy a House in the UK** that also promises long-term value.
+Sunderland has transformed from an industrial port into a modern digital hub. With sea views, strong employment growth, and affordable property, it’s one of the **[cheapest places to buy a house in the uk](u[rl](https://fridafinance.com/the-cheapest-places-to-buy-a-house-in-the-uk/))** that also promises long-term value.
 
 Why Buy Here:
 
