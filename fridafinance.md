@@ -65,7 +65,7 @@ Cultural and rural charm
 
 Average Price (2025): £130,000
 
-Sunderland has transformed from an industrial port into a modern digital hub. With sea views, strong employment growth, and affordable property, it’s one of the cheapest places to buy a house in the UK that also promises long-term value.
+Sunderland has transformed from an industrial port into a modern digital hub. With sea views, strong employment growth, and affordable property, it’s one of the [[text](url)](https://fridafinance.com/the-cheapest-places-to-buy-a-house-in-the-uk/) that also promises long-term value.
 
 Why Buy Here:
 
